@@ -140,10 +140,11 @@ export const ArchiveJournalDrawer: React.FC<ArchiveJournalDrawerProps> = ({
                     {DAILY_SPECIMENS.map((spec) => {
                       const isToday = spec.specimenNumber === todayDailyNumber;
                       const isPast = spec.specimenNumber < todayDailyNumber;
-                      const isAvailable = isToday || isPast || unlockAllShowcase;
                       const isSelected = spec.specimenNumber === activeSpecimenNumber;
-                      const isSolved = solvedNumbers.has(spec.specimenNumber);
                       const archState = archiveRounds[spec.specimenNumber];
+                      const isAvailable =
+                        isToday || isPast || unlockAllShowcase || isSelected || Boolean(archState);
+                      const isSolved = solvedNumbers.has(spec.specimenNumber);
                       const animal = ANIMALS_BY_ID[spec.animalId];
 
                       return (

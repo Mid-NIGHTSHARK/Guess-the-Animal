@@ -337,6 +337,49 @@ export function App() {
     !roundOver && activeRound.guesses.length >= 4 && all4InspectionUnlocked;
   const showFirstVisitHint = !onboarded && activeRound.guesses.length === 0 && !isArchiveMode;
 
+  const nextSpecimenNumber = useMemo(() => {
+    const total = DAILY_SPECIMENS.length;
+    const completedSet = new Set(journal.map((p) => p.specimenNumber));
+    for (let offset = 1; offset <= total; offset++) {
+      const candidate = ((activeSpecimen.specimenNumber - 1 + offset) % total) + 1;
+      const isDailyCompleted =
+        candidate === todaySpecimen.specimenNumber && dailyRound.outcome !== 'playing';
+      const isArchiveCompleted = archiveRounds[candidate]?.outcome !== undefined &&
+        archiveRounds[candidate]?.outcome !== 'playing';
+      if (!completedSet.has(candidate) && !isDailyCompleted && !isArchiveCompleted) {
+        return candidate;
+      }
+    }
+    return (activeSpecimen.specimenNumber % total) + 1;
+  }, [
+    activeSpecimen.specimenNumber,
+    archiveRounds,
+    dailyRound.outcome,
+    journal,
+    todaySpecimen.specimenNumber,
+  ]);
+
+  const selectSpecimenNumber = useCallback(
+    (num: number | null) => {
+      if (modalTimerRef.current !== null) {
+        window.clearTimeout(modalTimerRef.current);
+        modalTimerRef.current = null;
+      }
+      setShowPlateModal(false);
+      if (num === null || num === todaySpecimen.specimenNumber) {
+        setArchiveSpecimenNumber(null);
+      } else {
+        setArchiveSpecimenNumber(num);
+      }
+    },
+    [todaySpecimen.specimenNumber]
+  );
+
+  const handleNextSpecimen = useCallback(() => {
+    soundEngine.playDetent();
+    selectSpecimenNumber(nextSpecimenNumber);
+  }, [nextSpecimenNumber, selectSpecimenNumber]);
+
   const handleToggleMute = () => {
     const next = !muted;
     soundEngine.setMuted(next);
@@ -368,7 +411,7 @@ export function App() {
             {isArchiveMode ? (
               <button
                 type="button"
-                onClick={() => setArchiveSpecimenNumber(null)}
+                onClick={() => selectSpecimenNumber(null)}
                 className="inline-flex items-center gap-1 rounded border border-brass/40 bg-[var(--accent-brass-soft)] px-2 py-0.5 font-mono text-[10px] tracking-[0.06em] uppercase text-brass hover:bg-brass/20"
               >
                 <RotateCcw className="h-2.5 w-2.5" strokeWidth={1.5} />
@@ -490,6 +533,8 @@ export function App() {
             specimen={activeSpecimen}
             onSubmitGuess={handleSubmitGuess}
             onOpenPlateCard={() => setShowPlateModal(true)}
+            nextSpecimenNumber={nextSpecimenNumber}
+            onNextSpecimen={handleNextSpecimen}
           />
 
           {/* 4. Taxonomic Resonance Telemetry */}
@@ -509,7 +554,9 @@ export function App() {
         lensUnlockOrder={activeRound.lensUnlockOrder}
         stats={stats}
         isArchive={isArchiveMode}
-        onReturnToDaily={() => setArchiveSpecimenNumber(null)}
+        onReturnToDaily={() => selectSpecimenNumber(null)}
+        nextSpecimenNumber={nextSpecimenNumber}
+        onNextSpecimen={handleNextSpecimen}
       />
 
       {/* How to Play Modal */}
@@ -525,8 +572,8 @@ export function App() {
         journal={journal}
         archiveRounds={archiveRounds}
         credits={creditsMap}
-        onSelectArchiveSpecimen={(num) => setArchiveSpecimenNumber(num)}
-        onReturnToToday={() => setArchiveSpecimenNumber(null)}
+        onSelectArchiveSpecimen={(num) => selectSpecimenNumber(num)}
+        onReturnToToday={() => selectSpecimenNumber(null)}
       />
     </div>
   );

@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
-import { Award, Check, Copy, ExternalLink, Eye, Flame, RotateCcw, X } from 'lucide-react';
+import { ArrowRight, Award, Check, Copy, ExternalLink, Eye, Flame, RotateCcw, X } from 'lucide-react';
 import type {
   AnimalEntry,
   DailySpecimenSpec,
@@ -28,6 +28,8 @@ interface SpecimenPlateModalProps {
   stats: DailyStats;
   isArchive: boolean;
   onReturnToDaily?: () => void;
+  nextSpecimenNumber: number;
+  onNextSpecimen: () => void;
 }
 
 const SPRING = { type: 'spring' as const, stiffness: 360, damping: 30 };
@@ -52,6 +54,8 @@ export const SpecimenPlateModal: React.FC<SpecimenPlateModalProps> = ({
   stats,
   isArchive,
   onReturnToDaily,
+  nextSpecimenNumber,
+  onNextSpecimen,
 }) => {
   const [tilt, setTilt] = useState({ rx: 0, ry: 0, gx: 50, gy: 50 });
   const [copied, setCopied] = useState(false);
@@ -309,34 +313,50 @@ export const SpecimenPlateModal: React.FC<SpecimenPlateModalProps> = ({
                   </div>
                 )}
 
-                {/* Actions: Copy Share Card + Inspect Lenses */}
-                <div className="flex flex-wrap items-center gap-2">
+                {/* Actions: Next Specimen + Copy Share Card + Inspect Lenses */}
+                <div className="flex flex-col gap-2">
                   <button
                     type="button"
-                    onClick={handleCopyShare}
-                    className="flex flex-1 items-center justify-center gap-2 rounded-xl bg-ink px-4 py-2.5 font-mono text-xs font-medium tracking-[0.08em] uppercase text-paper transition-opacity hover:opacity-90"
+                    onClick={onNextSpecimen}
+                    className="flex w-full items-center justify-center gap-2 rounded-xl bg-brass px-4 py-2.5 font-mono text-xs font-medium tracking-[0.08em] uppercase text-[#FCF9F2] transition-opacity hover:opacity-90"
                   >
-                    {copied ? (
-                      <>
-                        <Check className="h-4 w-4 text-exact" strokeWidth={1.75} />
-                        <span>Copied Result Card</span>
-                      </>
-                    ) : (
-                      <>
-                        <Copy className="h-4 w-4" strokeWidth={1.5} />
-                        <span>Share Result ({won ? `${guessIds.length}/${MAX_ATTEMPTS}` : `X/${MAX_ATTEMPTS}`})</span>
-                      </>
-                    )}
+                    <span>
+                      Next Specimen (#{String(nextSpecimenNumber).padStart(3, '0')})
+                    </span>
+                    <ArrowRight className="h-4 w-4" strokeWidth={1.75} />
                   </button>
 
-                  <button
-                    type="button"
-                    onClick={onClose}
-                    className="inline-flex items-center gap-1.5 rounded-xl border border-strong bg-surface px-3.5 py-2.5 font-mono text-xs font-medium tracking-[0.06em] uppercase text-ink transition-colors hover:bg-recessed"
-                  >
-                    <Eye className="h-3.5 w-3.5" strokeWidth={1.5} />
-                    <span>Inspect Lenses</span>
-                  </button>
+                  <div className="flex flex-wrap items-center gap-2">
+                    <button
+                      type="button"
+                      onClick={handleCopyShare}
+                      className="flex flex-1 items-center justify-center gap-2 rounded-xl bg-ink px-4 py-2.5 font-mono text-xs font-medium tracking-[0.08em] uppercase text-paper transition-opacity hover:opacity-90"
+                    >
+                      {copied ? (
+                        <>
+                          <Check className="h-4 w-4 text-exact" strokeWidth={1.75} />
+                          <span>Copied Result Card</span>
+                        </>
+                      ) : (
+                        <>
+                          <Copy className="h-4 w-4" strokeWidth={1.5} />
+                          <span>
+                            Share Result (
+                            {won ? `${guessIds.length}/${MAX_ATTEMPTS}` : `X/${MAX_ATTEMPTS}`})
+                          </span>
+                        </>
+                      )}
+                    </button>
+
+                    <button
+                      type="button"
+                      onClick={onClose}
+                      className="inline-flex items-center gap-1.5 rounded-xl border border-strong bg-surface px-3.5 py-2.5 font-mono text-xs font-medium tracking-[0.06em] uppercase text-ink transition-colors hover:bg-recessed"
+                    >
+                      <Eye className="h-3.5 w-3.5" strokeWidth={1.5} />
+                      <span>Inspect Lenses</span>
+                    </button>
+                  </div>
                 </div>
 
                 {/* Attribution Footer */}

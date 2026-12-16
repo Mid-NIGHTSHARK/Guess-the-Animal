@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
-import { CornerDownLeft, FileText, Search } from 'lucide-react';
+import { ArrowRight, CornerDownLeft, FileText, Search } from 'lucide-react';
 import type { AnimalEntry, DailySpecimenSpec } from '../types/specimen';
 import { MAX_ATTEMPTS, searchAnimals } from '../utils/gameLogic';
 
@@ -14,6 +14,8 @@ interface GuessBarProps {
   specimen: DailySpecimenSpec;
   onSubmitGuess: (animalId: string) => void;
   onOpenPlateCard: () => void;
+  nextSpecimenNumber: number;
+  onNextSpecimen: () => void;
 }
 
 const SPRING = { type: 'spring' as const, stiffness: 380, damping: 32 };
@@ -28,6 +30,8 @@ export const GuessBar: React.FC<GuessBarProps> = ({
   specimen,
   onSubmitGuess,
   onOpenPlateCard,
+  nextSpecimenNumber,
+  onNextSpecimen,
 }) => {
   const [query, setQuery] = useState('');
   const [isOpen, setIsOpen] = useState(false);
@@ -164,13 +168,23 @@ export const GuessBar: React.FC<GuessBarProps> = ({
               </span>
             </p>
           </div>
-          <button
-            type="button"
-            onClick={onOpenPlateCard}
-            className="rounded-lg border border-brass bg-brass px-4 py-2 font-mono text-xs font-medium tracking-[0.08em] uppercase text-[#FCF9F2] transition-opacity hover:opacity-90"
-          >
-            View Specimen Card
-          </button>
+          <div className="flex flex-wrap items-center gap-2">
+            <button
+              type="button"
+              onClick={onOpenPlateCard}
+              className="rounded-lg border border-strong bg-recessed px-3.5 py-2 font-mono text-xs font-medium tracking-[0.06em] uppercase text-ink transition-colors hover:bg-recessed/80"
+            >
+              View Card
+            </button>
+            <button
+              type="button"
+              onClick={onNextSpecimen}
+              className="inline-flex items-center gap-1.5 rounded-lg border border-brass bg-brass px-4 py-2 font-mono text-xs font-medium tracking-[0.08em] uppercase text-[#FCF9F2] transition-opacity hover:opacity-90"
+            >
+              <span>Next (#{String(nextSpecimenNumber).padStart(3, '0')})</span>
+              <ArrowRight className="h-3.5 w-3.5" strokeWidth={1.75} />
+            </button>
+          </div>
         </div>
       ) : (
         <div className="relative">
