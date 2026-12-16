@@ -1,0 +1,302 @@
+{
+  "pangolin": {
+    "id": "pangolin",
+    "width": 800,
+    "height": 544,
+    "imagePath": "/specimens/pangolin.webp",
+    "author": "Piekfrosch at German Wikipedia ( Original text: Piekfrosch (Wikipedia-User) )",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pangolin_borneo.jpg",
+    "sourceFile": "File:Pangolin_borneo.jpg"
+  },
+  "common-kingfisher": {
+    "id": "common-kingfisher",
+    "width": 1200,
+    "height": 1200,
+    "imagePath": "/specimens/common-kingfisher.webp",
+    "author": "Tony Wood",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alcedo_atthis_-England-8_(cropped).jpg",
+    "sourceFile": "File:Alcedo_atthis_-England-8_(cropped).jpg"
+  },
+  "chameleon": {
+    "id": "chameleon",
+    "width": 1200,
+    "height": 800,
+    "imagePath": "/specimens/chameleon.webp",
+    "author": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panther_chameleon_(Furcifer_pardalis)_male_Nosy_Be.jpg",
+    "sourceFile": "File:Panther_chameleon_(Furcifer_pardalis)_male_Nosy_Be.jpg"
+  },
+  "axolotl": {
+    "id": "axolotl",
+    "width": 1200,
+    "height": 669,
+    "imagePath": "/specimens/axolotl.webp",
+    "author": "LoKiLeCh",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Axolotl_ganz.jpg",
+    "sourceFile": "File:Axolotl_ganz.jpg"
+  },
+  "manta-ray": {
+    "id": "manta-ray",
+    "width": 800,
+    "height": 600,
+    "imagePath": "/specimens/manta-ray.webp",
+    "author": "jon hanson from london, UK",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Manta_birostris-Thailand4.jpg",
+    "sourceFile": "File:Manta_birostris-Thailand4.jpg"
+  },
+  "clouded-leopard": {
+    "id": "clouded-leopard",
+    "width": 1200,
+    "height": 800,
+    "imagePath": "/specimens/clouded-leopard.webp",
+    "author": "Rushenb",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Neofelis_nebulosa,_Clouded_leopard.jpg",
+    "sourceFile": "File:Neofelis_nebulosa,_Clouded_leopard.jpg"
+  },
+  "shoebill": {
+    "id": "shoebill",
+    "width": 797,
+    "height": 1200,
+    "imagePath": "/specimens/shoebill.webp",
+    "author": "Bob Owen",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Balaeniceps_rex_-Ueno_Zoo,_Tokyo,_Japan-8a.jpg",
+    "sourceFile": "File:Balaeniceps_rex_-Ueno_Zoo,_Tokyo,_Japan-8a.jpg"
+  },
+  "cuttlefish": {
+    "id": "cuttlefish",
+    "width": 1200,
+    "height": 800,
+    "imagePath": "/specimens/cuttlefish.webp",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sepia_com%C3%BAn_(Sepia_officinalis),_Parque_natural_de_la_Arr%C3%A1bida,_Portugal,_2020-07-21,_DD_62.jpg",
+    "sourceFile": "File:Sepia_común_(Sepia_officinalis),_Parque_natural_de_la_Arrábida,_Portugal,_2020-07-21,_DD_62.jpg"
+  },
+  "fennec-fox": {
+    "id": "fennec-fox",
+    "width": 1200,
+    "height": 930,
+    "imagePath": "/specimens/fennec-fox.webp",
+    "author": "Drew Avery",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fennec_Fox_Vulpes_zerda.jpg",
+    "sourceFile": "File:Fennec_Fox_Vulpes_zerda.jpg"
+  },
+  "poison-dart-frog": {
+    "id": "poison-dart-frog",
+    "width": 1200,
+    "height": 818,
+    "imagePath": "/specimens/poison-dart-frog.webp",
+    "author": "H. Zell",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dendrobates_tinctorius_-_Karlsruhe_Zoo_05.jpg",
+    "sourceFile": "File:Dendrobates_tinctorius_-_Karlsruhe_Zoo_05.jpg"
+  },
+  "secretarybird": {
+    "id": "secretarybird",
+    "width": 1200,
+    "height": 960,
+    "imagePath": "/specimens/secretarybird.webp",
+    "author": "Sumeet Moghe",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Secretary_bird_Mara_for_WC.jpg",
+    "sourceFile": "File:Secretary_bird_Mara_for_WC.jpg"
+  },
+  "komodo-dragon": {
+    "id": "komodo-dragon",
+    "width": 1200,
+    "height": 857,
+    "imagePath": "/specimens/komodo-dragon.webp",
+    "author": "James Jolokia ( james1203 )",
+    "license": "CC BY 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:202306_Varanus_komodoensis.jpg",
+    "sourceFile": "File:202306_Varanus_komodoensis.jpg"
+  },
+  "narwhal": {
+    "id": "narwhal",
+    "width": 1200,
+    "height": 800,
+    "imagePath": "/specimens/narwhal.webp",
+    "author": "пресс-служба ПАО \"Газпром нефть\"",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D1%80%D0%B2%D0%B0%D0%BB_%D0%B2_%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9_%D0%90%D1%80%D0%BA%D1%82%D0%B8%D0%BA%D0%B5.jpg",
+    "sourceFile": "File:Нарвал_в_российской_Арктике.jpg"
+  },
+  "peacock": {
+    "id": "peacock",
+    "width": 800,
+    "height": 1200,
+    "imagePath": "/specimens/peacock.webp",
+    "author": "Kandukuru Nagarjun from Bangalore, India",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Peacock_on_tree_(52077240794).jpg",
+    "sourceFile": "File:Peacock_on_tree_(52077240794).jpg"
+  },
+  "okapi": {
+    "id": "okapi",
+    "width": 1200,
+    "height": 801,
+    "imagePath": "/specimens/okapi.webp",
+    "author": "Daniel Jolivet",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saint-Aignan_(Loir-et-Cher)._Okapi.jpg",
+    "sourceFile": "File:Saint-Aignan_(Loir-et-Cher)._Okapi.jpg"
+  },
+  "snow-leopard": {
+    "id": "snow-leopard",
+    "width": 1200,
+    "height": 900,
+    "imagePath": "/specimens/snow-leopard.webp",
+    "author": "Irbis1983",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Irbis4.JPG",
+    "sourceFile": "File:Irbis4.JPG"
+  },
+  "southern-cassowary": {
+    "id": "southern-cassowary",
+    "width": 1200,
+    "height": 900,
+    "imagePath": "/specimens/southern-cassowary.webp",
+    "author": "Summerdrought",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Southern_Cassowary_7071.jpg",
+    "sourceFile": "File:Southern_Cassowary_7071.jpg"
+  },
+  "gharial": {
+    "id": "gharial",
+    "width": 1200,
+    "height": 800,
+    "imagePath": "/specimens/gharial.webp",
+    "author": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gharial_(Gavialis_gangeticus)_male.jpg",
+    "sourceFile": "File:Gharial_(Gavialis_gangeticus)_male.jpg"
+  },
+  "red-panda": {
+    "id": "red-panda",
+    "width": 1200,
+    "height": 795,
+    "imagePath": "/specimens/red-panda.webp",
+    "author": "Mathias Appel",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red_Panda_(24986761703).jpg",
+    "sourceFile": "File:Red_Panda_(24986761703).jpg"
+  },
+  "emperor-penguin": {
+    "id": "emperor-penguin",
+    "width": 747,
+    "height": 1200,
+    "imagePath": "/specimens/emperor-penguin.webp",
+    "author": "Ian Duffy from UK",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aptenodytes_forsteri_-Snow_Hill_Island,_Antarctica_-adults_and_juvenile-8.jpg",
+    "sourceFile": "File:Aptenodytes_forsteri_-Snow_Hill_Island,_Antarctica_-adults_and_juvenile-8.jpg"
+  },
+  "malayan-tapir": {
+    "id": "malayan-tapir",
+    "width": 1200,
+    "height": 835,
+    "imagePath": "/specimens/malayan-tapir.webp",
+    "author": "Rufus46",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schabrackentapir_Tapirus_indicus_Tiergarten-Nuernberg-1.jpg",
+    "sourceFile": "File:Schabrackentapir_Tapirus_indicus_Tiergarten-Nuernberg-1.jpg"
+  },
+  "flamingo": {
+    "id": "flamingo",
+    "width": 1200,
+    "height": 800,
+    "imagePath": "/specimens/flamingo.webp",
+    "author": "Giles Laurent",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:010_Greater_flamingos_male_and_female_in_the_Camargue_during_mating_season_Photo_by_Giles_Laurent.jpg",
+    "sourceFile": "File:010_Greater_flamingos_male_and_female_in_the_Camargue_during_mating_season_Photo_by_Giles_Laurent.jpg"
+  },
+  "octopus": {
+    "id": "octopus",
+    "width": 1200,
+    "height": 900,
+    "imagePath": "/specimens/octopus.webp",
+    "author": "NOAA/R. N. Lea [1]",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Enteroctopus_dolfeini.jpg",
+    "sourceFile": "File:Enteroctopus_dolfeini.jpg"
+  },
+  "mandrill": {
+    "id": "mandrill",
+    "width": 919,
+    "height": 1200,
+    "imagePath": "/specimens/mandrill.webp",
+    "author": "Katma0601",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mandrill_Albert_September_2015_Zoo_Berlin_(2).jpg",
+    "sourceFile": "File:Mandrill_Albert_September_2015_Zoo_Berlin_(2).jpg"
+  },
+  "snowy-owl": {
+    "id": "snowy-owl",
+    "width": 1200,
+    "height": 800,
+    "imagePath": "/specimens/snowy-owl.webp",
+    "author": "Chuck Homler d/b/a Focus On Wildlife",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:SnowyOwlAmericanBlackDuck.jpg",
+    "sourceFile": "File:SnowyOwlAmericanBlackDuck.jpg"
+  },
+  "giraffe": {
+    "id": "giraffe",
+    "width": 949,
+    "height": 1200,
+    "imagePath": "/specimens/giraffe.webp",
+    "author": "Muhammad Mahdi Karim Facebook The making of this document was supported by Wikimedia CH . ( Submit your project! ) For a",
+    "license": "GFDL 1.2",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giraffe_Mikumi_National_Park.jpg",
+    "sourceFile": "File:Giraffe_Mikumi_National_Park.jpg"
+  },
+  "puffin": {
+    "id": "puffin",
+    "width": 1200,
+    "height": 1200,
+    "imagePath": "/specimens/puffin.webp",
+    "author": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Puffin_(Fratercula_arctica).jpg",
+    "sourceFile": "File:Puffin_(Fratercula_arctica).jpg"
+  },
+  "tiger": {
+    "id": "tiger",
+    "width": 1200,
+    "height": 800,
+    "imagePath": "/specimens/tiger.webp",
+    "author": "Tisha Mukherjee",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bengal_tiger_in_Sanjay_Dubri_Tiger_Reserve_December_2024_by_Tisha_Mukherjee_11.jpg",
+    "sourceFile": "File:Bengal_tiger_in_Sanjay_Dubri_Tiger_Reserve_December_2024_by_Tisha_Mukherjee_11.jpg"
+  },
+  "platypus": {
+    "id": "platypus",
+    "width": 1200,
+    "height": 800,
+    "imagePath": "/specimens/platypus.webp",
+    "author": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Duck-billed_platypus_(Ornithorhynchus_anatinus)_Scottsdale.jpg",
+    "sourceFile": "File:Duck-billed_platypus_(Ornithorhynchus_anatinus)_Scottsdale.jpg"
+  },
+  "sloth": {
+    "id": "sloth",
+    "width": 900,
+    "height": 1200,
+    "imagePath": "/specimens/sloth.webp",
+    "author": "Stefan Laube ( Tauchgurke )",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bradypus.jpg",
+    "sourceFile": "File:Bradypus.jpg"
+  }
+}

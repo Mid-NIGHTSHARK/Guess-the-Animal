@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root,
+[data-theme='light'] {
+  --bg-paper: #F5F1E8;
+  --bg-surface: #FCF9F2;
+  --bg-recessed: #ECE6D8;
+  --ink-primary: #171918;
+  --ink-muted: #5D635F;
+  --border-hairline: rgba(23, 25, 24, 0.12);
+  --border-strong: rgba(23, 25, 24, 0.24);
+  --accent-brass: #A87E34;
+  --accent-brass-soft: rgba(168, 126, 52, 0.12);
+  --status-exact: #2D7D57;
+  --status-exact-ink: #FCF9F2;
+  --status-partial: #C68425;
+  --status-partial-ink: #FCF9F2;
+  --status-miss-bg: rgba(23, 25, 24, 0.06);
+  --status-miss-ink: #5D635F;
+  --viewport-bg: #161816;
+  color-scheme: light;
+}
+
+[data-theme='dark'] {
+  --bg-paper: #0C0E0D;
+  --bg-surface: #141715;
+  --bg-recessed: #1B1F1C;
+  --ink-primary: #ECE8DF;
+  --ink-muted: #949B96;
+  --border-hairline: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.18);
+  --accent-brass: #C9A45C;
+  --accent-brass-soft: rgba(201, 164, 92, 0.14);
+  --status-exact: #2D7D57;
+  --status-exact-ink: #ECE8DF;
+  --status-partial: #C68425;
+  --status-partial-ink: #ECE8DF;
+  --status-miss-bg: rgba(255, 255, 255, 0.06);
+  --status-miss-ink: #949B96;
+  --viewport-bg: #080908;
+  color-scheme: dark;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--bg-paper);
+    color: var(--ink-primary);
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Procedural fine paper / film grain overlay (strictly 0.03 opacity, non-blocking) */
+.paper-grain-overlay {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 60;
+  opacity: 0.03;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: 220px 220px;
+}
+
+/* Custom thin archival scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 3px;
+}
